@@ -1,0 +1,17 @@
+*{
+    margin: 0 ;
+    padding : 0;
+    box-sizing: border -box ;
+}
+html,body{
+    height: 100% ;
+    width: 100% ;   
+}
+
+#box1{ height: 100%; width: 100%;  background-size: cover;
+background-image:url(https://wallpaperaccess.com/full/649442.jpg) ;
+text-align: center;
+text-transform: capitalize; padding: 15px;
+
+}
+button{ height:40px ;width: 200px; font-size: medium; background-color: aquamarine; border: 2px , solid, red;}
